@@ -1,0 +1,71 @@
+#match
+
+#hari = 1
+#match hari:
+  #  case 1:
+      #  print("Senin")
+   # case 2:
+       # print("Selasa")
+   # case 3:
+       # print("Rabu")
+    #case 4:
+       # print("Kamis")
+    #case 5:
+       # print("Jumat")
+    #case 6:
+       # print("Sabtu")
+   # case 7:
+        #print("Minggu")
+
+#bulan = 10
+#match bulan:
+    #case 1:
+       # print("Januari")
+   # case 2:
+       # print("Februari")
+   # case 3:
+        #print("Maret")
+   # case 4:
+       # print("April")
+   # case 5:
+       # print("Mei")
+   # case 6:
+        #print("Juni")
+    #case 7:
+       # print("Juli")
+    #case 8:
+       # print("Agustus")
+    #case 9:
+       # print("September")
+    #case 10:
+       # print("Oktober")
+    #case 11:
+        #print("November")
+    #case 12:
+        #print("Desember")
+    #case _:
+       # print("Bulan tidak valid")
+
+#bulan = 12
+#hari = 7
+#match hari:
+    #case 1 | 2 | 3 | 4 | 5 if bulan ==10:
+        #print("Sekolah di bulan Oktober")
+    #case 1 | 2 | 3 | 4 | 5 if bulan ==1:
+        #print("Sekolah di bulan Januari")
+    #case _:
+        #print("No match")
+        
+#hari = 7
+#match hari:
+    #case 1 | 2 | 3 | 4 | 5 :
+       #print("Masuk sekolah")
+    #case 6 | 7 :
+       # print("yeayy libur")
+       
+#nested
+max = int(input("jumlah bintang: "))
+for i in range(max):
+    for j in range(0, max - i):
+        print("*", end= " ")
+    print() 
